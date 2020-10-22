@@ -9,7 +9,7 @@ Note:
 When following the steps below you will need access to the docker command and may therefore need to `sudo su`.
 
 ## Step 1: Build Kong.  
-1.1) Set up your build repos<br>
+### 1.1) Set up your build repos
 Clone the LinuxForHealth kong, kong-build-tools and docker-kong repositories:
 ```
 git clone https://github.com/LinuxForHealth/kong.git
@@ -18,7 +18,7 @@ git clone https://github.com/LinuxForHealth/docker-kong.git
 ```
 The kong-build-tools and docker-kong repos contain the s390x build modifications. The kong repo contains no modifications, but is at the current tested level of the Kong next branch for s390x builds. Clone the repos into the same directory, so kong, kong-build-tools and docker-kong are at the same directory level.
 
-1.2) Choose your Kong branch<br>
+### 1.2) Choose your Kong branch
 If you are building against Kong 2.1.4, check out the 2.1.4 tagged release:
 ```
 cd kong
@@ -31,7 +31,7 @@ cd kong
 git checkout next
 ```
 
-1.2) Set the OpenResty version<br>
+### 1.2) Set the OpenResty version
 Navigate to Dockerfile.openresty and set the correct Openresty version for your build.
 ```
 cd kong-build-tools/dockerfiles
@@ -42,11 +42,11 @@ If you are building against Kong 2.1.4, set ARG RESTY_VERSION=1.17.8.2
 
 If you are building against Kong next, set ARG RESTY_VERSION=1.15.8.3.
 
-1.3) Set your docker repo
+### 1.3) Set your docker repo
 
-1.4) Build Kong apk
+### 1.4) Build Kong apk
 
-1.5) Build Kong alpine image
+### 1.5) Build Kong alpine image
 
 
 ## Step 2: Test Kong (Optional)
