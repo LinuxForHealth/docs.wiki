@@ -48,18 +48,47 @@ Navigate to the kong-build-tools Makefile and set your Docker Hub repository.
 cd ../kong-build-tools
 ```
 If you are building against Kong 2.1.4, navigate to line 95.
+
 If you are building against Kong next, navigate to line 79.
 
 Set DOCKER_REPOSITORY to your docker repository, e.g. <your_id>/kong
 
 ### 1.5) Build Kong apk
+From the kong-build-tools directory, build the apk for the alpine image.
+```
+make package-kong
+```
+This build will take several minutes. At the end of the build, copy the resulting apk file to docker-kong.
+```
+cp output/* ../docker-kong/alpine
+```
 
 ### 1.6) Build Kong alpine image
+Navigate to the docker-kong repo, change the name of the apk file and build the kong docker image.
+```
+cd ../docker-kong/alpine
+mv kong-2.1.4.s390x.apk.tar.gz kong.tar.gz
+cd ..
+make build
+```
+The result of this build will be a local docker image tagged `kong-alpine:latest`. Find the id of this image, then tag this file with your own info and push to your Docker Hub repo.
+```
+docker images
+docker tag <image_id> <your_docker_id>/kong:2.1.4-s390x
+docker push <your_docker_id>/kong:2.1.4-s390x
+```
 
+To create your own multi-arch image, extract the amd64 and arm64 images from the official Kong Docker Hub images by running docker pull on the respective platforms and push these images to your own repo. Then put the images together into a single multi-arch image using docker manifest:
+```
+docker manifest create \
+<your_docker_id>/kong:2.1.4 \
+--amend <your_docker_id>/kong:2.1.4-s390x \
+--amend <your_docker_id>/kong:2.1.4-amd64 \
+--amend <your_docker_id>/kong:2.1.4-arm64
+```
 
 ## Step 2: Test Kong (Optional)
-2.1) Run all test cases
-
-References:
-
-
+### 2.1) Run all test cases
+```
+make test-kong
+```
