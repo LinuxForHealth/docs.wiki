@@ -16,7 +16,7 @@ git clone https://github.com/LinuxForHealth/kong.git
 git clone https://github.com/LinuxForHealth/kong-build-tools.git
 git clone https://github.com/LinuxForHealth/docker-kong.git
 ```
-The kong-build-tools and docker-kong repos contain the s390x build modifications. The kong repo contains no modifications, but is at the current tested level of the Kong next branch for s390x builds. Clone the repos into the same directory, so kong, kong-build-tools and docker-kong are at the same directory level.
+The kong-build-tools and docker-kong repos contain the s390x build modifications. The kong repo contains no modifications, but is at the current tested level of the Kong next branch for s390x builds. Clone the repos so that kong, kong-build-tools and docker-kong are at the same directory level.
 
 ### 1.2) Choose your Kong branch
 If you are building against Kong 2.1.4, check out the 2.1.4 tagged release:
