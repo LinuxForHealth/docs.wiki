@@ -22,6 +22,6 @@ When following the steps below you will need access to the docker command and ma
 2.1) Run all test cases
 
 References:
-CouchDB 3.1.0 Documentation
+
 
 
