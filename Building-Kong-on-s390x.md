@@ -38,9 +38,9 @@ cd kong-build-tools/dockerfiles
 ```
 Edit Dockerfile.openresty and navigate to line 70.
 
-If you are building against Kong 2.1.4, set ARG RESTY_VERSION=1.17.8.2
+If you are building against Kong 2.1.4, set ARG RESTY_VERSION=1.15.8.3
 
-If you are building against Kong next, set ARG RESTY_VERSION=1.15.8.3
+If you are building against Kong next, set ARG RESTY_VERSION=1.17.8.2
 
 ### 1.4) Set your docker repo
 Navigate to the kong-build-tools Makefile and set your Docker Hub repository.
