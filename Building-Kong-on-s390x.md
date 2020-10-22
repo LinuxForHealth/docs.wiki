@@ -47,6 +47,8 @@ Navigate to the kong-build-tools Makefile and set your Docker Hub repository.
 ```
 cd ../kong-build-tools
 ```
+Edit Makefile
+
 If you are building against Kong 2.1.4, navigate to line 95.
 
 If you are building against Kong next, navigate to line 79.
