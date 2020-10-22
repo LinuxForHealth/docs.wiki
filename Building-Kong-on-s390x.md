@@ -31,7 +31,7 @@ cd kong
 git checkout next
 ```
 
-### 1.2) Set the OpenResty version
+### 1.3) Set the OpenResty version
 Navigate to Dockerfile.openresty and set the correct Openresty version for your build.
 ```
 cd kong-build-tools/dockerfiles
@@ -40,13 +40,21 @@ Edit Dockerfile.openresty and navigate to line 70.
 
 If you are building against Kong 2.1.4, set ARG RESTY_VERSION=1.17.8.2
 
-If you are building against Kong next, set ARG RESTY_VERSION=1.15.8.3.
+If you are building against Kong next, set ARG RESTY_VERSION=1.15.8.3
 
-### 1.3) Set your docker repo
+### 1.4) Set your docker repo
+Navigate to the kong-build-tools Makefile and set your Docker Hub repository.
+```
+cd ../kong-build-tools
+```
+If you are building against Kong 2.1.4, navigate to line 95.
+If you are building against Kong next, navigate to line 79.
 
-### 1.4) Build Kong apk
+Set DOCKER_REPOSITORY to your docker repository, e.g. <your_id>/kong
 
-### 1.5) Build Kong alpine image
+### 1.5) Build Kong apk
+
+### 1.6) Build Kong alpine image
 
 
 ## Step 2: Test Kong (Optional)
