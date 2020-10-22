@@ -79,8 +79,9 @@ docker images
 docker tag <image_id> <your_docker_id>/kong:2.1.4-s390x
 docker push <your_docker_id>/kong:2.1.4-s390x
 ```
+Congratulations! You have now built Kong on s390x. If you need a multi-arch docker image, continue on to the next optional step.
 
-To create your own multi-arch image, extract the amd64 and arm64 images from the official Kong Docker Hub images by running docker pull on the respective platforms and push these images to your own repo. Then put the images together into a single multi-arch image using docker manifest:
+(Optional) To create your own multi-arch image, extract the amd64 and arm64 images from the official Kong Docker Hub images by running docker pull on the respective platforms and push these images to your own repo. Then put the images together into a single multi-arch image using docker manifest:
 ```
 docker manifest create \
 <your_docker_id>/kong:2.1.4 \
