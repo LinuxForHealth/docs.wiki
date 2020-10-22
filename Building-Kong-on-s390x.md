@@ -1,5 +1,5 @@
 # Building Kong on s390x
-The instructions provided below specify the steps to build Kong version 2.1.4 and 'next' on Linux on IBM Z for the following distributions:
+The instructions provided below specify the steps to build Kong version 2.1.4 or Kong 'next' on Linux on IBM Z for the following distributions:
 
 * Ubuntu (18.04)
 
@@ -8,7 +8,7 @@ If you do not need a custom build of Kong on s390x, you may opt for the multi-ar
 General Note:
 When following the steps below you will need access to the docker command and may therefore need to `sudo su`.
 
-## Step 1 : Building Kong
+## Step 1 : Build Kong
 1.1) Set up build environment
 
 1.2) Set OpenResty version
@@ -18,10 +18,9 @@ When following the steps below you will need access to the docker command and ma
 1.4) Build Kong alpine image
 
 
-## Step 2: Testing (Optional)
+## Step 2: Test Kong (Optional)
 2.1) Run all test cases
 
 References:
-
 
 
