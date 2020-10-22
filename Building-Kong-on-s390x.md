@@ -13,9 +13,11 @@ When following the steps below you will need access to the docker command and ma
 
 1.2) Set OpenResty version
 
-1.3) Build Kong apk
+1.3) Set your docker repo
 
-1.4) Build Kong alpine image
+1.4) Build Kong apk
+
+1.5) Build Kong alpine image
 
 
 ## Step 2: Test Kong (Optional)
