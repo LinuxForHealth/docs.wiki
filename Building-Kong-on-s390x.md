@@ -8,7 +8,7 @@ The instructions provided below specify the steps to build Kong version 2.1.4 or
 General Note:
 When following the steps below you will need access to the docker command and may therefore need to `sudo su`.
 
-## Step 1 : Build Kong
+## Step 1: Build Kong
 1.1) Set up build environment
 
 1.2) Set OpenResty version
