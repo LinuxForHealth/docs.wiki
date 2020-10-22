@@ -8,7 +8,7 @@ The instructions provided below specify the steps to build Kong version 2.1.4 or
 Note:
 When following the steps below you will need access to the docker command and may therefore need to `sudo su`.
 
-## Step 1: Build Kong
+## Step 1: Build Kong.  
 1.1) Set up your build repos
 Clone the LinuxForHealth kong, kong-build-tools and docker-kong repositories:
 ```
@@ -18,7 +18,7 @@ git clone https://github.com/LinuxForHealth/docker-kong.git
 ```
 The kong-build-tools and docker-kong repos contain the s390x build modifications. The kong repo contains no modifications, but is at the current tested level of the Kong next branch for s390x builds. Clone the repos into the same directory, so kong, kong-build-tools and docker-kong are at the same directory level.
 
-1.2) Choose your Kong branch
+1.2) Choose your Kong branch  
 If you are building against Kong 2.1.4, check out the 2.1.4 tagged release:
 ```
 cd kong
