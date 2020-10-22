@@ -92,6 +92,8 @@ docker manifest create \
 
 ## Step 2: Test Kong (Optional)
 ### 2.1) Run all test cases
+Navigate to kong-build-tools and run the rests.
 ```
+cd ../kong-build-tools
 make test-kong
 ```
