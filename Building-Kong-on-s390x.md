@@ -55,7 +55,7 @@ If you are building against Kong next, navigate to line 79.
 
 Set DOCKER_REPOSITORY to your docker repository, e.g. <your_id>/kong
 
-### 1.5) Build Kong apk
+### 1.5) Build the Kong apk
 From the kong-build-tools directory, build the apk for the alpine image.
 ```
 make package-kong
@@ -65,7 +65,7 @@ This build will take several minutes. At the end of the build, copy the resultin
 cp output/* ../docker-kong/alpine
 ```
 
-### 1.6) Build Kong alpine image
+### 1.6) Build the Kong alpine image
 Navigate to the docker-kong repo, change the name of the apk file and build the kong docker image.
 ```
 cd ../docker-kong/alpine
